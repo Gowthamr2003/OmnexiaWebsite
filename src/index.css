@@ -1,1 +1,34 @@
-/* Cleared default styles */
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #2c2c2c;
+    --secondary-color: #5a5a5a;
+    --accent-color: #0066cc;
+    --light-bg: rgba(255, 255, 255, 0.2);
+    --card-bg: rgba(255, 255, 255, 0.3);
+    --border-color: rgba(255, 255, 255, 0.5);
+    --bg-darkness: 5%;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body, #root {
+    background: linear-gradient(
+        to right,
+        rgb(191, 88, 197),   /* left */
+        rgb(127, 66, 215),   /* middle */
+        rgb(63, 44, 204)     /* right */
+    );
+    color: var(--primary-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+    font-weight: 300;
+    min-height: 100vh;
+}
